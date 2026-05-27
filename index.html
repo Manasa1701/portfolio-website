@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Manasa | Accessible Portfolio Website</title>
+
+  <meta name="description" content="Professional accessible portfolio website built using semantic HTML5, WCAG accessibility standards, responsive design, and SEO optimization." />
+
+  <meta name="keywords" content="Portfolio, HTML5, Accessibility, WCAG, Frontend Developer" />
+
+  <meta name="author" content="Manasa" />
+
+  <meta name="theme-color" content="#111827" />
+
+  <meta property="og:title" content="Manasa Portfolio" />
+
+  <meta property="og:description" content="Accessible semantic portfolio website." />
+
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <header role="banner">
+
+    <div class="container">
+
+      <h1>Manasa</h1>
+
+      <p class="subtitle">Frontend Developer & Accessibility Enthusiast</p>
+
+      <nav role="navigation" aria-label="Primary Navigation">
+
+        <button class="menu-btn" aria-label="Toggle Navigation Menu">Menu</button>
+
+        <ul class="nav-menu">
+
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+      </nav>
+
+      <button id="theme-toggle" aria-label="Toggle Dark Mode">Toggle Theme</button>
+
+    </div>
+
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" aria-labelledby="hero-heading">
+
+      <div class="container">
+
+        <img src="profile.jpg" alt="Portrait of Manasa Frontend Developer" class="profile-image" loading="lazy" />
+
+        <h2 id="hero-heading">Building Accessible & Responsive Websites</h2>
+
+        <p>Passionate about semantic HTML5, accessibility, responsive design, and SEO-friendly development.</p>
+
+        <a href="projects.html" class="btn">Explore Projects</a>
+
+        <a href="resume.pdf" download class="btn">Download Resume</a>
+
+      </div>
+
+    </section>
+
+    <section aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading">About Me</h2>
+        <article>
+          <p>Computer Science student passionate about frontend development, accessibility engineering, and modern UI design.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <div class="container">
+
+        <h2 id="skills-heading">Technical Skills</h2>
+
+        <div class="grid">
+
+          <article class="card">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>React</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Programming</h3>
+            <ul>
+              <li>Java</li>
+              <li>C++</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Tools</h3>
+            <ul>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>Figma</li>
+            </ul>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="social-heading">
+      <div class="container">
+        <h2 id="social-heading">Connect With Me</h2>
+
+        <ul class="social-links">
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+
+    <div class="container">
+
+      <nav aria-label="Footer Navigation">
+
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+      </nav>
+
+      <p>© 2026 Manasa Portfolio</p>
+
+    </div>
+
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+    });
+
+    const menuBtn = document.querySelector(".menu-btn");
+    const navMenu = document.querySelector(".nav-menu");
+
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
